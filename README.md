@@ -340,6 +340,6 @@ button:hover {
 ```
 
 ## OUTPUT:
-c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-03 233848.png
+![alt text](<Screenshot 2026-12-03 233848.png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
